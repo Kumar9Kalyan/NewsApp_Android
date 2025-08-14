@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/breakingNewFragment"
+        android:title="@string/breaking_news"
+        android:icon="@drawable/ic_breaking_news"
+        app:showAsAction="always"
+        />
+    <item
+        android:id="@+id/savedNewsFragment"
+        android:title="@string/saved_news"
+        android:icon="@drawable/ic_favourite"
+        app:showAsAction="always"
+        />
+    <item
+        android:id="@+id/searchNewsFragment"
+        android:title="@string/search_news"
+        android:icon="@drawable/ic_all_news"
+        app:showAsAction="always"
+        />
+
+</menu>

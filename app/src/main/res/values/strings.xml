@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">NewApp</string>
+    <string name="breaking_news">Breaking news</string>
+    <string name="saved_news">Saved News</string>
+    <string name="search_news">Search news</string>
+    <string name="the_request_timed_out">Request Timed Out</string>
+    <string name="server_error">Server Error</string>
+    <string name="unknown">Unknown</string>
+</resources>
